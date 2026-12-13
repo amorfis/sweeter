@@ -12,7 +12,7 @@ const CONFIG = {
 // ---- Collection gallery -------------------------------------------------------
 // images/gallery/NN.jpg (large) + images/gallery/thumb/NN.jpg (grid).
 // Shown in a fresh random order on every page load.
-const GALLERY_COUNT = 47;
+const GALLERY_COUNT = 48;
 function shuffle(list) {
   for (let i = list.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
