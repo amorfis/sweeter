@@ -61,6 +61,9 @@ const GALLERY_FILES = [
   "blekitny-azur-liscie.jpg",
   "brazowy-azur-liscie-dekolt-v.jpg",
   "czarno-bialy-sweter.jpg",
+  "sliwkowy-moher-noszony.jpg",
+  "granatowy-sweter-babelki.jpg",
+  "zielony-sweter-swinki.jpg",
 ];
 function shuffle(list) {
   for (let i = list.length - 1; i > 0; i--) {
