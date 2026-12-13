@@ -10,9 +10,58 @@ const CONFIG = {
 };
 
 // ---- Collection gallery -------------------------------------------------------
-// images/gallery/NN.jpg (large) + images/gallery/thumb/NN.jpg (grid).
+// Each name below needs two files with that name:
+// images/gallery/<name> (large) + images/gallery/thumb/<name> (grid).
+// To add a photo add both files and a line here; to remove one, delete both files and its line.
 // Shown in a fresh random order on every page load.
-const GALLERY_COUNT = 47;
+const GALLERY_FILES = [
+  "bezowe-swetry-warkocze.jpg",
+  "brazowy-azur-liscie-noszony.jpg",
+  "brazowy-moher-fredzle.jpg",
+  "bezowy-moher-bufiaste-rekawy.jpg",
+  "bezowy-kardigan-fredzle-noszony.jpg",
+  "chabrowy-moher-babelki.jpg",
+  "karmelowy-moher-noszony.jpg",
+  "kremowy-azur-liscie-dekolt-v.jpg",
+  "czerwony-kardigan-moher-noszony.jpg",
+  "szary-moher-babelki.jpg",
+  "kremowy-kardigan-roze.jpg",
+  "fioletowy-kardigan-z-psem.jpg",
+  "malinowy-kardigan-kokarda.jpg",
+  "czarny-kardigan-kokarda.jpg",
+  "brazowy-kardigan-warkocze.jpg",
+  "bezowy-kardigan-moher.jpg",
+  "bezowy-kardigan-rozowe-fredzle.jpg",
+  "bezowy-azur-liscie-dekolt-v.jpg",
+  "bezowy-kardigan-babelki-drzewo.jpg",
+  "rozowy-moher-noszony.jpg",
+  "bezowy-azur-liscie-detal.jpg",
+  "bezowy-golf-azurowy.jpg",
+  "kremowy-moher-kokarda-detal.jpg",
+  "kremowy-gruby-azur.jpg",
+  "pudrowy-azur-liscie.jpg",
+  "szary-fredzle-czarno-bialy.jpg",
+  "brazowy-kardigan-guziki-fredzle.jpg",
+  "kremowy-azur-liscie-okragly-dekolt.jpg",
+  "brazowy-sweter-kwiat.jpg",
+  "liliowy-kardigan-moher.jpg",
+  "czarny-sweter-love.jpg",
+  "kremowy-kardigan-roze-noszony.jpg",
+  "stos-swetrow.jpg",
+  "kremowy-moher-apaszka.jpg",
+  "kremowy-moher-fredzle.jpg",
+  "kremowy-kardigan-niebieskie-kwiaty.jpg",
+  "bialy-kardigan-babelki-kokarda.jpg",
+  "grafitowy-kardigan-noszony.jpg",
+  "szary-sweter-gole-plecy-kokarda.jpg",
+  "blekitny-kardigan-babelki-noszony.jpg",
+  "kremowy-kardigan-wiazany.jpg",
+  "karmelowy-azur-liscie.jpg",
+  "rozowy-kardigan-pasy.jpg",
+  "blekitny-azur-liscie.jpg",
+  "brazowy-azur-liscie-dekolt-v.jpg",
+  "czarno-bialy-sweter.jpg",
+];
 function shuffle(list) {
   for (let i = list.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -20,7 +69,7 @@ function shuffle(list) {
   }
   return list;
 }
-const GALLERY = shuffle(Array.from({ length: GALLERY_COUNT }, (_, i) => String(i + 1).padStart(2, "0") + ".jpg"));
+const GALLERY = shuffle([...GALLERY_FILES]);
 
 // ---- Opinions ticker -----------------------------------------------------------
 // opinions/NN.txt, one opinion per file. Shown in a fresh random order on every page load.
