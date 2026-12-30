@@ -64,6 +64,7 @@ const GALLERY_FILES = [
   "sliwkowy-moher-noszony.jpg",
   "granatowy-sweter-babelki.jpg",
   "zielony-sweter-swinki.jpg",
+  "kolorowy-sweter-pasy-fredzle.jpg",
 ];
 function shuffle(list) {
   for (let i = list.length - 1; i > 0; i--) {
